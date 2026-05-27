@@ -1,4 +1,4 @@
-# 🛡️ Zerodays Notes | Patch 3
+# 🛡️ Zerodays Notes | Patch 2
 
 **Local-First. Zero-Knowledge. End-to-End Encrypted.**
 
@@ -10,8 +10,8 @@ Zerodays Notes is a stealth-grade, browser-based note-taking application designe
 
 Access the application instantly via these hosted mirrors:
 
-*   **Primary Mirror:** [http://zerodays-notes-patch-2.vercel.app/](http://zerodays-notes-patch-2.vercel.app/)
-*   **Secondary Mirror:** [https://zd.notes.p2.ultimatetool.2bd.net](https://zd.notes.p2.ultimatetool.2bd.net)
+*   **Primary Mirror:** [https://zerodays-notes-patch-2.vercel.app/](https://zerodays-notes-patch-2.vercel.app/)
+*   **Secondary Mirror:** [http://zd.notes.p2.ultimatetool.2bd.net](https://zd.notes.p2.ultimatetool.2bd.net)
 
 *(Note: While the app is hosted online, all encryption and data storage still occur strictly within your local browser's IndexedDB. The server only delivers the static HTML/JS files.)*
 
